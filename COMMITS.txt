@@ -1,0 +1,6 @@
+Initial commit: project skeleton and README
+Add SPEC.md: technical requirements for pilot
+Add RFP.md: procurement requirements
+Add PILOT.md: pilot plan and KPIs
+Add LEGAL.md: privacy checklist (AEPD)
+Add ARCHITECTURE.md: system overview
